@@ -1730,30 +1730,14 @@
         // 1. FIREBASE INITIALIZATION & ENVIRONMENT CONFIG
         // =========================================================================
         // 👉 KHI UP LÊN GITHUB PAGES: Thay chữ null bên dưới bằng đoạn firebaseConfig bạn copy từ Firebase Console
-        const MANUAL_FIREBASE_CONFIG = <script type="module">
-  // Import the functions you need from the SDKs you need
-  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
-  import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-analytics.js";
-  // TODO: Add SDKs for Firebase products that you want to use
-  // https://firebase.google.com/docs/web/setup#available-libraries
-
-  // Your web app's Firebase configuration
-  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
-  const firebaseConfig = {
-    apiKey: "AIzaSyAzC8q5RVM0oPvDXETxtt4p29sty9nBLJ4",
-    authDomain: "dungchuvanhungnguoiban.firebaseapp.com",
-    databaseURL: "https://dungchuvanhungnguoiban-default-rtdb.asia-southeast1.firebasedatabase.app",
-    projectId: "dungchuvanhungnguoiban",
-    storageBucket: "dungchuvanhungnguoiban.firebasestorage.app",
-    messagingSenderId: "562312539810",
-    appId: "1:562312539810:web:70337703a5f953abe2b1fb",
-    measurementId: "G-ECMFE3LHN5"
-  };
-
-  // Initialize Firebase
-  const app = initializeApp(firebaseConfig);
-  const analytics = getAnalytics(app);
-</script>
+        const MANUAL_FIREBASE_CONFIG = {
+  apiKey: "AIzaSy...",
+  authDomain: "dungchuvanhungnguoiban.firebaseapp.com",
+  projectId: "dungchuvanhungnguoiban",
+  storageBucket: "dungchuvanhungnguoiban.firebasestorage.app",
+  messagingSenderId: "...",
+  appId: "..."
+};
         /* Ví dụ khi dán vào:
         const MANUAL_FIREBASE_CONFIG = {
             apiKey: "AIzaSy...",
